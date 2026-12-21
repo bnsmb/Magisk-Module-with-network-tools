@@ -44,7 +44,6 @@ Or you fork this GitHub repository and use the GitHub Action "**Release**" to cr
 
 ----
 
-General tools for trouble shooting issues in Android are available in this GitHub repository: [https://github.com/bnsmb/Magisk-Module-with-Debug-tools](https://github.com/bnsmb/Magisk-Module-with-Debug-tools)
 
 Another GitHub repository with binaries for Android is [https://github.com/bnsmb/binaries-for-Android](https://github.com/bnsmb/binaries-for-Android/)
 
