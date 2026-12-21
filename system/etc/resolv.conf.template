@@ -1,0 +1,8 @@
+# do not modify or delete the next line
+# this is the resolv.conf file provided by the Magisk module network_tools
+#
+# public available nameserver
+# 
+nameserver 8.8.8.8
+nameserver 1.1.1.1
+

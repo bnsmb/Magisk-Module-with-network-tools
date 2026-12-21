@@ -1,0 +1,6 @@
+# do not modify or delete the next line
+# this is the hosts file provided by the Magisk module network_tools
+#
+127.0.0.1       localhost
+::1             ip6-localhost
+

@@ -1,0 +1,6 @@
+id=network_tools
+name=network_tools
+version=2.0.0
+versionCode=3
+author=Bernd.Schemmer@gmx.de
+description=various network tools for terminal sessions
